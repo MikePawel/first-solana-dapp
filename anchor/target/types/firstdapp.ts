@@ -5,7 +5,7 @@
  * IDL can be found at `target/idl/firstdapp.json`.
  */
 export type Firstdapp = {
-  "address": "coUnmi3oBUtwtd9fjeAvSsJssXh5A5xyPbhpewyzRVF",
+  "address": "Fc5DJdD671iUeeU9KnzdKm4PuBNz1SeuR976KSNqwgka",
   "metadata": {
     "name": "firstdapp",
     "version": "0.1.0",
@@ -138,14 +138,14 @@ export type Firstdapp = {
     {
       "name": "firstdapp",
       "discriminator": [
-        255,
-        176,
-        4,
-        245,
-        188,
-        253,
-        124,
-        25
+        64,
+        80,
+        115,
+        218,
+        18,
+        104,
+        38,
+        99
       ]
     }
   ],
